@@ -34,7 +34,7 @@ Des modes avancés existent :
 ```
 
 - `/sell hand` vend l'objet tenu en main.
-- `/sell all` vend d'un coup tous les objets vendables de votre inventaire.
+- `/sell all` vend d'un coup tous les objets vendables de votre inventaire ainsi que de votre /sac.
 - `/sell item` vend tous les exemplaires de l'objet tenu en main, dans votre inventaire et votre sac.
 
 Ces modes se débloquent au fil des [SkyGrades](../progression/skygrades.md), ou directement avec le **Premium**.
